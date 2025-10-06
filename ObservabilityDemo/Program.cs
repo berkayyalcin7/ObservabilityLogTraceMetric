@@ -17,7 +17,7 @@ using var activitySource = new ActivitySource("ObservabilityDemo.Main");
 
 Console.WriteLine("🚀 OpenTelemetry Demo Uygulaması Başlatılıyor...");
 Console.WriteLine("📊 Sampling Rate: %100 (Demo için)");
-Console.WriteLine("📝 Trace'ler console'a yazdırılacak");
+Console.WriteLine("📝 Trace'ler console'a yazdırılacak ");
 Console.WriteLine();
 
 // Ana işlem
